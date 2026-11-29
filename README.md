@@ -17,7 +17,7 @@
 ## 프로젝트
 
 - [SIEM Lab](https://github.com/acvbbnm/siem-project)
-- [Evidence Atlas](https://github.com/acvbbnm/dfir)
+- [CaseStrata](https://github.com/acvbbnm/casestrata-ai-dfir)
 - [AI Sherpa](https://github.com/acvbbnm/cloud)
 
 ## 아카이브

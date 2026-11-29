@@ -18,15 +18,15 @@
 
 [최종 보고서](https://github.com/acvbbnm/siem-project/blob/main/report/README.md) · [탐지 룰과 SPL](https://github.com/acvbbnm/siem-project/blob/main/detection/README.md)
 
-### [Evidence Atlas](https://github.com/acvbbnm/dfir)
+### [CaseStrata](https://github.com/acvbbnm/casestrata-ai-dfir)
 
-Windows 포렌식 조사 도구 · 개인 프로젝트
+AI와 함께 쓰는 침해사고 분석 도구 · 개인 프로젝트
 
-KAPE CSV 산출물의 원래 행·해시·시각 의미를 보존하고, 시간축과 공유 참조 그래프로 탐색하도록 만들었습니다. Sigma 탐지 후보·로컬 AI 가설과 manifest 기반 사건 가져오기를 연결했습니다.
+수집이 끝난 증거를 읽기 전용으로 적재하고, AI 에이전트가 MCP 도구 50개로 수사 초안을 씁니다. 분석가는 같은 화면의 수사 지도에서 원본 로그를 확인해 서명으로 확정합니다. AI의 모든 주장에는 원본 로그를 가리키는 인용이 붙고, 결과는 KISA 양식 보고서로 봉인합니다.
 
-<sub>Python · SQLite · Neo4j · Elasticsearch · Sigma · 근거 보존</sub>
+<sub>Python · SQLite · MCP · Sigma 규칙 · 원본 인용 · 승인 체인</sub>
 
-[설계서](https://github.com/acvbbnm/dfir/blob/main/DESIGN.md). AWS 확장은 코드와 로컬 검증까지 마쳤고, 실제 AWS에는 아직 배포하지 않았습니다.
+[설계 문서 PDF](https://github.com/acvbbnm/casestrata-ai-dfir/tree/main/docs) · [배포판](https://github.com/acvbbnm/casestrata-ai-dfir/tree/main/release)
 
 ### [AI Sherpa](https://github.com/acvbbnm/cloud)
 
@@ -59,7 +59,7 @@ Crackme 검증 루틴, PE 헤더 복구, 안티디버깅, 코드 케이브·후�
 
 ### Digital forensics
 
-디스크 이미징·해시 검증, MBR/GPT·NTFS/FAT32 구조와 부트 섹터 분석을 실습하고 C로 타임스탬프·파일 시그니처 분석 코드를 작성했습니다. KAPE 처리 결과와 Windows 아티팩트 분석은 [Evidence Atlas](https://github.com/acvbbnm/dfir)로 연결했습니다.
+디스크 이미징·해시 검증, MBR/GPT·NTFS/FAT32 구조와 부트 섹터 분석을 실습하고 C로 타임스탬프·파일 시그니처 분석 코드를 작성했습니다. KAPE 처리 결과와 Windows 아티팩트 분석은 [CaseStrata](https://github.com/acvbbnm/casestrata-ai-dfir)로 연결했습니다.
 
 ### Cloud and API security
 
