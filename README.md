@@ -22,4 +22,4 @@
 
 ## 아카이브
 
-[AI 오케스트레이션](https://github.com/acvbbnm/ai_orchestration) · [SeSAC 학습 기록](https://github.com/acvbbnm/sesac-study-notes) · [학교 학습 기록](https://github.com/acvbbnm/school-study-notes) · [실습 상세](docs/PROJECT_DETAILS.md#practice)
+[AI 오케스트레이션](https://github.com/acvbbnm/ai_orchestration) · [SeSAC 학습 기록](https://github.com/acvbbnm/sesac-study-notes) · [실습 상세](docs/PROJECT_DETAILS.md#practice)
