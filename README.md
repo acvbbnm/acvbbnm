@@ -15,9 +15,10 @@
 <p><strong>Security</strong><br><img src="assets/skills/security-icons.svg" width="512" alt="Burp Suite, Wireshark, Splunk / SPL, x32dbg, IDA, FTK Imager, HxD, Postman"></p>
 
 ## 프로젝트
-
-- [SIEM Lab](https://github.com/acvbbnm/siem-project)
 - [CaseStrata](https://github.com/acvbbnm/casestrata-ai-dfir)
+  
+- [SIEM Lab](https://github.com/acvbbnm/siem-project)
+
 - [AI Sherpa](https://github.com/acvbbnm/cloud)
 
 ## 아카이브
