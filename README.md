@@ -26,7 +26,7 @@
 **Study** · [AI 오케스트레이션](https://github.com/acvbbnm/ai_orchestration) · [SeSAC 학습 기록](https://github.com/acvbbnm/sesac-study-notes) · [실습 상세](docs/PROJECT_DETAILS.md#practice)
 
 
-**해커톤** · [Skill Radar](https://github.com/acvbbnm/skill-radar) (LangChain KR Deep Agents 해커톤)
+**해커톤** · [Skill Radar](https://github.com/acvbbnm/skill-radar) (2026 LangChain Personal Agent Hackathon)
 
 
 **CTF** · [LISAthon-ADAPT 2026 풀이](https://github.com/acvbbnm/lisathon-adapt-2026-writeups)
