@@ -4,8 +4,6 @@
 
 <p align="center"><strong>Contact</strong></p>
 
-<p align="center"><a href="https://cooperative-cave-e9b.notion.site/41c70716154e81b289fde409f3bae4c9"><img src="assets/notion.svg" width="23" height="23" align="middle" alt=""> Notion</a></p>
-
 <p align="center"><a href="mailto:kbw11111@naver.com">kbw11111@naver.com</a></p>
 
 ## Skills
