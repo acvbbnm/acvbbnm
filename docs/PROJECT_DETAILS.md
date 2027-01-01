@@ -79,7 +79,7 @@ AI를 활용한 보안전문가 양성과정 수료
 
 ## Experiments and learning
 
-- [AI 오케스트레이션](https://github.com/acvbbnm/ai_orchestration) · AI CLI 역할 분담 실험과 실패 분석
+- [AI 학습 기록](https://github.com/acvbbnm/ai-study) · AI 협업 방식, Blood 언어, AI CLI 역할 분담 실험
 - [SeSAC 학습 기록](https://github.com/acvbbnm/sesac-study-notes) · 보안 교육 과정 학습·실습 기록
 
 ---
